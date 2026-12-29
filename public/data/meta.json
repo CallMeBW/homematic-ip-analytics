@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T16:30:33.371Z",
-  "source": "HmIP_Export_EC1D_29_26_2026_05_26.zip",
+  "generatedAt": "2026-12-29T16:49:36.373Z",
+  "source": "HmIP_Export_EC1D_29_48_2026_05_48.zip",
   "rooms": [
     "Wohnzimmer",
     "Schlafzimmer",
@@ -15,15 +15,16 @@
     "Apartment": "#1a2332"
   },
   "firstTs": 1733482928680,
-  "lastTs": 1793046527043,
-  "totalRawPoints": 374754,
+  "lastTs": 1798562757752,
+  "totalRawPoints": 432531,
   "roomCount": 4,
   "seasons": {
     "heating": "Detected heating seasons (onset→offset)",
     "offSeason": "Summer season (outside heating intervals)",
     "intervals": [
       "2024-12-06 → 2025-04-20",
-      "2025-10-04 → 2026-04-23"
+      "2025-10-04 → 2026-04-23",
+      "2026-11-10 → 2026-12-29"
     ]
   },
   "heatingSeasons": [
@@ -40,6 +41,13 @@
       "startTs": 1759536000000,
       "endTs": 1776902400000,
       "days": 202
+    },
+    {
+      "start": "2026-11-10",
+      "end": "2026-12-29",
+      "startTs": 1794268800000,
+      "endTs": 1798502400000,
+      "days": 50
     }
   ]
 }

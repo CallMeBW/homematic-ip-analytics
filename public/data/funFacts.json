@@ -4,7 +4,7 @@
     "group": "apartment",
     "icon": "wave",
     "title": "Most stable climate",
-    "text": "Bad (σ = 2.04°C)",
+    "text": "Bad (σ = 1.98°C)",
     "room": "Bad"
   },
   {
@@ -19,7 +19,7 @@
     "group": "apartment",
     "icon": "split",
     "title": "Most even day",
-    "text": "Only 0.14°C between rooms on 2026-03-05"
+    "text": "Only 0.09°C between rooms on 2026-12-19"
   },
   {
     "id": "coldest-day",
@@ -40,6 +40,6 @@
     "group": "apartment",
     "icon": "leaf",
     "title": "Seasonal swing",
-    "text": "Heating seasons average 19.8°C vs summer season 23.3°C"
+    "text": "Heating seasons average 19.8°C vs summer season 23.2°C"
   }
 ]

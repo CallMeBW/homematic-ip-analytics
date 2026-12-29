@@ -67,11 +67,18 @@ function main() {
     else console.warn(`  unknown category ${category}`);
   }
 
-  const rooms = Object.keys(byRoom).sort(
-    (a, b) =>
-      (ROOM_ORDER.indexOf(a) === -1 ? 99 : ROOM_ORDER.indexOf(a)) -
-      (ROOM_ORDER.indexOf(b) === -1 ? 99 : ROOM_ORDER.indexOf(b))
-  );
+  const rooms = Object.keys(byRoom)
+    .filter((room) => {
+      const { actual, setpoint } = byRoom[room];
+      if (actual.length || setpoint.length) return true;
+      console.warn(`  skip (no thermostat series): ${room}`);
+      return false;
+    })
+    .sort(
+      (a, b) =>
+        (ROOM_ORDER.indexOf(a) === -1 ? 99 : ROOM_ORDER.indexOf(a)) -
+        (ROOM_ORDER.indexOf(b) === -1 ? 99 : ROOM_ORDER.indexOf(b))
+    );
 
   const roomSummaries = [];
   const dailyAll = [];
