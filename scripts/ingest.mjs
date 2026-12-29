@@ -479,13 +479,15 @@ function main() {
         samples: bucket.means.length,
       };
     });
-  const widestDay = apartmentDaily.reduce(
+  const multiRoomDays = apartmentDaily.filter((d) => Object.keys(d.rooms).length >= 2);
+  const spreadDays = multiRoomDays.length ? multiRoomDays : apartmentDaily;
+  const widestDay = spreadDays.reduce(
     (best, d) => (d.spread > best.spread ? d : best),
-    apartmentDaily[0]
+    spreadDays[0]
   );
-  const tightestDay = apartmentDaily.reduce(
+  const tightestDay = spreadDays.reduce(
     (best, d) => (d.spread < best.spread ? d : best),
-    apartmentDaily[0]
+    spreadDays[0]
   );
   const coldestDay = apartmentDaily.reduce(
     (best, d) => (d.avg < best.avg ? d : best),
